@@ -1,6 +1,6 @@
 <!-- Cover Photo -->
 <p align="center">
-  <img src="./github-cover" width="100%" alt="Rakibul Islam's Cover Banner" style="border-radius: 8px; border: 1px solid #30363d;" />
+  <img src="./github-cover.png" width="100%" alt="Rakibul Islam's Cover Banner" style="border-radius: 8px; border: 1px solid #30363d;" />
 </p>
 
 <!-- Social Profile Card Showcase -->
